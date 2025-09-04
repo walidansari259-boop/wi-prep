@@ -1,0 +1,2 @@
+Das ist meine erste Notiz. 
+Heute lerne ich Python!
